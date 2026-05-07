@@ -1,0 +1,124 @@
+body{
+    /* background-image: url("./backgroundDebian.png"); 
+    background-repeat : no-repeat;
+    min-height: 100%;
+    background-attachment: fixed;
+    background-size: cover;
+    background-attachment: fixed;*/
+    overflow-x:hidden;
+    color:white;
+}
+
+
+::selection{
+  background-color : #FFFFFF;
+  color : #C7D3B3;
+}
+
+a::selection {
+  color: #C7D3B3;
+  text-decoration: none;
+}
+
+
+a {
+  color: #C7D3B3;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #C7D3B3;
+  text-decoration:none;
+}
+
+
+footer {
+  background-color: #C7D3B3;
+  padding: 20px 5px 5px 5px;
+  display: flex;
+}
+
+
+header {
+  z-index: 9;
+  position: sticky;
+  line-height: 1;
+  display:block;
+  background-color: #2B2B2F;
+}
+
+h1{
+    color: #C7D3B3;
+}
+
+h1::selection{
+    color: #2B2B2F;
+}
+
+h2{
+    padding-top: 15px;
+}
+
+.hr_custom{
+    background-color: #C7D3B3;
+    margin: 0 250px 0 250px; 
+}
+
+nav{
+  display: flex;
+  z-index:10;
+}
+
+
+p{
+  z-index: 2;
+  color: #E7E7E3;
+  padding-left:50px;
+}
+
+h1 {
+  color: #2B2D2F;
+  padding-left:50px;
+}
+
+ul{
+    display: inline;
+    color: #2B2D2F;
+}
+
+
+section{
+    border: 50%;
+    background-color: #2B2D2F;
+    padding: 25px 0 25px 0;
+}
+
+img{
+    max-width: 75%;
+    max-height: auto;
+    margin-left: 150px;
+}
+
+#graph:hover{
+    box-shadow: 8px 8px 8px 10px #C7D3B3;
+}
+
+table{
+  border-collapse: collapse;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+th, td{
+  border: 1px solid #E7E7E3;
+  padding: 10px;
+  color: #E7E7E3;
+}
+
+.banner_jumbo{
+    background-color: #E7E7E3;
+}
+
+.motd{
+    padding: 0 25px 0 25px;
+}

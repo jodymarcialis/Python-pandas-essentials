@@ -1,0 +1,35 @@
+
+        <hr class="mb-4 hr_custom">
+        </section>
+        <footer class="mt-auto text-dark">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <h5>About Us</h5>
+                            <p class="text-dark">MARCIALIS Jody, L2 Informatique (2025-26)</p>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <h5>Quick Links</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="#" class="text-decoration-none text-dark">Home</a></li>
+                                <li><a href="#" class="text-decoration-none text-dark">Services</a></li>
+                                <li><a href="#" class="text-decoration-none text-dark">Contact</a></li>
+                            </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Follow Us</h5>
+                        <div>
+                            <p class="text-dark"> Image svg de panda à mettre</p>
+                        </div>
+                    </div>
+                </div>
+                <hr class="mb-4">
+                <div class="row">
+                    <div class="col-md-12 text-center">
+                        <p  class="text-dark">&copy; 2026 Company Name. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
